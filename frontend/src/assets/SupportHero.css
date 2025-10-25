@@ -1,0 +1,25 @@
+#supportHero{
+    background-color: rgb(56,126,209);
+    color:white;
+
+}
+#supportHero a{
+    color: White;
+}
+
+#supportWrapper{
+    display: flex;
+    justify-content:space-between;
+    margin:0 140px;
+
+}
+#supportHero input{
+    padding: 18px 60px;
+    width:85%;
+    font-size: 20px;
+    border-radius: 10px;
+    border:none;
+}
+#support{
+    margin-left: 45px;
+}

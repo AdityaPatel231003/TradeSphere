@@ -1,0 +1,26 @@
+.custommargin{
+    margin-top: 110px;
+}
+.customrow{
+    display: flex;       
+    gap: 20px;          
+    flex-wrap: wrap;     
+    justify-content: space-evenly;  
+}
+
+.customrow a{
+    text-decoration: none;
+    color: gray; 
+}
+.customdecor a{
+    text-decoration: none;
+    color: gray;
+    font-size:medium;  
+}
+.customdecor {
+  display: flex;
+  flex-direction: column; 
+  gap: 1px; 
+  flex-wrap: wrap;
+
+}
